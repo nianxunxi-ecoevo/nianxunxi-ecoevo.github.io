@@ -1,0 +1,25 @@
+title: "Nianxun Xi"
+email: "nianxunxi@gmail.com"
+description: "Plant-soil feedback, community ecology, eco-evolutionary dynamics, disease ecology"
+baseurl: "" # 如果是 user.github.io 留空，否则填 repo 名称
+url: "https://nianxunxi-ecoevo.github.io" # 替换为你的 GitHub Pages 域
+theme: minima
+plugins:
+  - jekyll-scholar
+  - jekyll-feed
+  - jekyll-seo-tag
+
+scholar:
+  style: apa
+  locale: en
+  bibliography: _data/publications.bib
+  source: "_data/publications.bib"
+  sort: date
+  filename_badge: false
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "default"
